@@ -140,6 +140,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 blog_name: blog # blog_name will be displayed in your blog page
 blog_description: measurements and explainers on LLMs and AI agents
 permalink: /blog/:year/:title/
+future: true # show posts dated later than the build day (a post dated tomorrow would otherwise vanish until the next build)
 lsi: false # produce an index for related posts
 
 # Pagination
